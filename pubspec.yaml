@@ -18,7 +18,7 @@ dependencies:
   saglik_motoru:
     git:
       url: https://github.com/taktemurr-ops/saglik-motoru
-      ref: 87853cb20735761a0cab6fed4753dddc423f1c1b
+      ref: 4ccf12cbd301933c2eb489d4ef186ed0f597eb03
   # Merkezdeki araçlar (her biri kendi deposunda)
   uyg_adim_sayar:
     git:
@@ -177,7 +177,7 @@ dependency_overrides:
   saglik_motoru:
     git:
       url: https://github.com/taktemurr-ops/saglik-motoru
-      ref: 87853cb20735761a0cab6fed4753dddc423f1c1b
+      ref: 4ccf12cbd301933c2eb489d4ef186ed0f597eb03
 
 dev_dependencies:
   flutter_test:
