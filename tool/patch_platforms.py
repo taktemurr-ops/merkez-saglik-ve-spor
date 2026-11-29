@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Patches the platform folders created by `flutter create` (CI step).
 
-* Android: app name, INTERNET permission, AdMob APPLICATION_ID, minSdk 23
+* Android: app name, INTERNET permission, AdMob APPLICATION_ID, minSdk 26 (Health Connect)
   (Android 6+), target/compile SDK >= 35, every screen size (phones,
   tablets, foldables, Chromebooks; resizable multi-window), HTTPS-only
   network security config, optional release signing from CI secrets.
@@ -75,6 +75,29 @@ def android():
                      "android.permission.POST_NOTIFICATIONS", "android.permission.RECEIVE_BOOT_COMPLETED"):
             if perm not in s:
                 s = s.replace("<application", '<uses-permission android:name="%s"/>\n    <application' % perm, 1)
+        # Health Connect: yalnız adım OKUMA (yazma yok). Play Console'da beyan gerekir
+        # (ship/ek6_kullanici.md). İzin açıklaması uygulamanın kendi ekranında gösterilir.
+        if "android.permission.health.READ_STEPS" not in s:
+            s = s.replace("<application", '<uses-permission android:name="android.permission.health.READ_STEPS"/>\n    <application', 1)
+        if "com.google.android.apps.healthdata" not in s:
+            q = '<package android:name="com.google.android.apps.healthdata"/>'
+            if "<queries>" in s:
+                s = s.replace("<queries>", "<queries>\n        " + q, 1)
+            else:
+                s = s.replace("<application", "<queries>\n        %s\n    </queries>\n    <application" % q, 1)
+        if "ACTION_SHOW_PERMISSIONS_RATIONALE" not in s:
+            s = s.replace(
+                "</intent-filter>",
+                '</intent-filter>\n            <intent-filter>\n'
+                '                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE"/>\n'
+                '            </intent-filter>', 1)
+            s = s.replace(
+                "</application>",
+                '    <activity-alias android:name="ViewPermissionUsageActivity" android:exported="true"\n'
+                '            android:targetActivity=".MainActivity" android:permission="android.permission.START_VIEW_PERMISSION_USAGE">\n'
+                '            <intent-filter>\n                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE"/>\n'
+                '                <category android:name="android.intent.category.HEALTH_PERMISSIONS"/>\n            </intent-filter>\n'
+                '        </activity-alias>\n    </application>', 1)
         for feat in ("android.hardware.camera", "android.hardware.camera.flash", "android.hardware.location.gps", "android.hardware.microphone",
                      "android.hardware.sensor.stepcounter", "android.hardware.sensor.stepdetector"):
             if feat not in s:
@@ -152,12 +175,12 @@ def android():
         s = read(gradle)
         kts = gradle.endswith(".kts")
         if kts:
-            s = s.replace("minSdk = flutter.minSdkVersion", "minSdk = maxOf(flutter.minSdkVersion, 23)")
+            s = s.replace("minSdk = flutter.minSdkVersion", "minSdk = maxOf(flutter.minSdkVersion, 26)")
             s = s.replace("targetSdk = flutter.targetSdkVersion", "targetSdk = maxOf(flutter.targetSdkVersion, 35)")
             s = s.replace("compileSdk = flutter.compileSdkVersion", "compileSdk = maxOf(flutter.compileSdkVersion, 35)")
         else:
-            s = s.replace("minSdkVersion flutter.minSdkVersion", "minSdkVersion Math.max(flutter.minSdkVersion, 23)")
-            s = s.replace("minSdk flutter.minSdkVersion", "minSdk Math.max(flutter.minSdkVersion, 23)")
+            s = s.replace("minSdkVersion flutter.minSdkVersion", "minSdkVersion Math.max(flutter.minSdkVersion, 26)")
+            s = s.replace("minSdk flutter.minSdkVersion", "minSdk Math.max(flutter.minSdkVersion, 26)")
         # Yerel bildirim eklentisi Java 8+ kütüphaneleri ister (desugaring).
         if kts and "isCoreLibraryDesugaringEnabled" not in s:
             s = s.replace("compileOptions {", "compileOptions {\n        isCoreLibraryDesugaringEnabled = true", 1)
@@ -196,6 +219,8 @@ def ios():
         )
         extra = ""
         for key, text in (
+            ("NSHealthShareUsageDescription", "Adım sayar, onay verirseniz Sağlık uygulamasından yalnızca son 7 günün adım sayısını okur; veri cihazda kalır, hiçbir şey yazılmaz veya gönderilmez. / With your consent, the step counter only reads the last 7 days of step counts from Health; data stays on the device and nothing is written or sent."),
+            ("NSHealthUpdateUsageDescription", "Uygulama Sağlık'a veri yazmaz. / The app does not write any data to Health."),
             ("NSMotionUsageDescription", "Hareket verisi yalnızca adım sayarda adımları saymak için kullanılır; cihazdan çıkmaz. / Motion data is used only to count steps in the step counter; it never leaves the device."),
             ("NSCameraUsageDescription", "Kamera ve flaş yalnızca nabız tahmini sırasında kullanılır; görüntü kaydedilmez. / The camera and flash are used only during the pulse estimate; no images are saved."),
             ("NSMicrophoneUsageDescription", "Mikrofon yalnızca Uyku Sesi Kaydı'nda gece kaydı açıkken ses düzeyini ölçmek ve isterseniz kısa kesitleri cihaza kaydetmek için kullanılır; ses gönderilmez. / The microphone is used only in the Sleep Sound Journal while a night recording is on, to measure sound and optionally save short clips on the device; audio is never sent."),
@@ -322,9 +347,25 @@ def android_backup():
         write(man, s)
 
 
+
+def health_activity():
+    """Health Connect izin ekranı FlutterFragmentActivity ister (health eklentisi)."""
+    for root, _, files in os.walk("android/app/src/main"):
+        for f in files:
+            if f in ("MainActivity.kt", "MainActivity.java"):
+                p = os.path.join(root, f)
+                s = read(p)
+                s = s.replace("io.flutter.embedding.android.FlutterActivity", "io.flutter.embedding.android.FlutterFragmentActivity")
+                s = re.sub(r"\bFlutterActivity\(\)", "FlutterFragmentActivity()", s)
+                s = re.sub(r"extends FlutterActivity\b", "extends FlutterFragmentActivity", s)
+                write(p, s)
+
+
 if __name__ == "__main__":
     android()
+    health_activity()
     android_backup()
     ios()
     web()
     print("platform folders patched")
+
