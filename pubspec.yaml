@@ -13,12 +13,12 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
   # Araçların ortak motoru
   saglik_motoru:
     git:
       url: https://github.com/taktemurr-ops/saglik-motoru
-      ref: f9a0e29572041f2b987f8fcdbfbac57d3fb4de66
+      ref: ccafc7e168e1e1d636623c54a7b59a7c6292efa0
   # Merkezdeki araçlar (her biri kendi deposunda)
   uyg_adim_sayar:
     git:
@@ -173,11 +173,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
   saglik_motoru:
     git:
       url: https://github.com/taktemurr-ops/saglik-motoru
-      ref: f9a0e29572041f2b987f8fcdbfbac57d3fb4de66
+      ref: ccafc7e168e1e1d636623c54a7b59a7c6292efa0
 
 dev_dependencies:
   flutter_test:
