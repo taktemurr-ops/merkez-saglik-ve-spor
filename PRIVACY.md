@@ -7,6 +7,7 @@ _Son güncelleme / Last updated: 2026-11-29_
 - Araçlar internet olmadan çalışır. Sağlık ve esenlik kayıtlarınız (adım, su, kilo, uyku, kalori, tansiyon/şeker, ilaç saatleri, ruh hali, günlükler) yalnızca **cihazınızda** saklanır; hiçbir sunucuya gönderilmez, satılmaz, reklam hedeflemesinde kullanılmaz.
 - Hesap, ad, e-posta veya kişi listesi **istemeyiz ve toplamayız**.
 - **Hareket sensörü / fiziksel etkinlik** izni yalnızca adım sayarda adımları saymak için kullanılır.
+- **Health Connect / Sağlık**: Adım sayarda "Sağlık uygulamasından adımları al"a basıp onaylarsanız yalnızca son 7 günün adım sayısı okunur (READ_STEPS); veri cihazda kalır, Health Connect'e/Sağlık'a hiçbir şey yazılmaz, hiçbir yere gönderilmez. İzni sistem ayarlarından geri alabilirsiniz. Tıbbi amaçlı değildir.
 - **Konum** yalnızca koşu ve bisiklet kaydı açıkken mesafeyi ölçmek için kullanılır; arka planda izlenmez, gönderilmez. Rota çizimi cihazda kalır.
 - **Kamera ve flaş** yalnızca nabız tahmini (eğlence/esenlik amaçlı) sırasında kullanılır; görüntü kaydedilmez ve gönderilmez.
 - **Mikrofon** yalnızca Uyku Sesi Kaydı'nda, siz gece kaydını başlattığınızda ses düzeyini ölçmek için kullanılır. İsterseniz ses olaylarının kısa kesitleri (en fazla 20 sn) yalnızca uygulamanın cihazdaki klasöründe saklanır; hiçbir yere gönderilmez ve gece silindiğinde silinir. Araç horlama, uyku apnesi ya da başka bir durumu tespit etmez, teşhis koymaz.
@@ -24,6 +25,7 @@ _Son güncelleme / Last updated: 2026-11-29_
 - The tools work offline. Your health and wellness records (steps, water, weight, sleep, calories, blood pressure/sugar, medicine times, mood, journals) are stored **only on your device**; they are never sent to a server, sold or used for ad targeting.
 - We do **not** ask for or collect accounts, names, e-mail or contacts.
 - **Motion / physical activity** permission is used only to count steps in the step counter.
+- **Health Connect / Health**: if you tap "Get steps from your health app" in the step counter and agree, only the last 7 days of step counts are read (READ_STEPS); data stays on the device, nothing is written to Health Connect/Health and nothing is sent. You can revoke access in system settings. Not for medical use.
 - **Location** is used only while a run or ride is being recorded, to measure distance; never in the background and never sent. Route traces stay on the device.
 - The **camera and flash** are used only during the pulse estimate (for fun/wellness); no images are saved or sent.
 - The **microphone** is used only in the Sleep Sound Journal, after you start a night recording, to measure sound levels. If you choose, short clips of sound events (up to 20 s) are kept only in the app's folder on the device; they are never sent and are deleted with the night. The tool does not detect or diagnose snoring, sleep apnea or any other condition.
