@@ -13,153 +13,153 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 9b9e4186ed9b10d1b4ffd7b7deeec5376b304b34
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   # Araçların ortak motoru
   saglik_motoru:
     git:
       url: https://github.com/taktemurr-ops/saglik-motoru
-      ref: bc0c8328684a1a7cc7f698114ef3fa4a79b83935
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   # Merkezdeki araçlar (her biri kendi deposunda)
   uyg_adim_sayar:
     git:
       url: https://github.com/taktemurr-ops/uyg-adim-sayar
-      ref: 046ca35c6cd878035e7f199de1ba6ca59e9a1954
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_su_icme_hatirlatici:
     git:
       url: https://github.com/taktemurr-ops/app-003
-      ref: ca23412dc43889d1725f8ddfd036fb386b8019ff
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_kilo_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-kilo-takibi
-      ref: f4ad59c2b95b332e5e19779d3530455548e2165a
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_vucut_kitle_indeksi:
     git:
       url: https://github.com/taktemurr-ops/uyg-vucut-kitle-indeksi
-      ref: c06ba474d428be7d412ed1524985ce4899d88474
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_uyku_gunlugu:
     git:
       url: https://github.com/taktemurr-ops/app-004
-      ref: e2c4fedb8b3242bbab62ef13605cc5c5c24ef5f6
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_antrenman_zamanlayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-antrenman-zamanlayici
-      ref: ce5a4b35d397ac231734adee8706de78026a4c66
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_ev_egzersiz_programi:
     git:
       url: https://github.com/taktemurr-ops/uyg-ev-egzersiz-programi
-      ref: c537bc12ade62d7d11bcb97244362bd06b484d25
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_nefes_ve_meditasyon:
     git:
       url: https://github.com/taktemurr-ops/uyg-nefes-ve-meditasyon
-      ref: 08a419cd6b1f1d348b0c84b7bdfd22ab7aa1a318
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_kalori_sayaci:
     git:
       url: https://github.com/taktemurr-ops/app-005
-      ref: 21449897949d897e0f12307764a56b8504b7b5fc
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_aralikli_oruc_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-aralikli-oruc-takibi
-      ref: a08cee8b158a27ab14a4c6a8e75e74cf1c21ce42
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_tansiyon_ve_seker_gunlugu:
     git:
       url: https://github.com/taktemurr-ops/app-001-health-universe
-      ref: a674a4ca5aef5078936df0374e0f02ce41beb3ba
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_ilac_hatirlatici:
     git:
       url: https://github.com/taktemurr-ops/app-013
-      ref: 4a6d8bb8f0cf8ab845a59b475b2bc2eea3c3c0a1
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_goz_egzersizi:
     git:
       url: https://github.com/taktemurr-ops/uyg-goz-egzersizi
-      ref: 132e9d90dcf5e518a4225e96f3eeda301a4fb614
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_satranc_saati:
     git:
       url: https://github.com/taktemurr-ops/uyg-satranc-saati
-      ref: 585ac2a5d22bedec7ab10e147973bc600a8f334c
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_turnuva_fiksturu:
     git:
       url: https://github.com/taktemurr-ops/uyg-turnuva-fiksturu
-      ref: e0ad78385189eecf2eadb8a6dd1fa6a6f4b07514
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_gorme_ve_renk_korlugu_testi:
     git:
       url: https://github.com/taktemurr-ops/uyg-gorme-ve-renk-korlugu-testi
-      ref: bac90fa2e1f330122d270a7efafb6faadc7001df
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_isitme_testi:
     git:
       url: https://github.com/taktemurr-ops/uyg-isitme-testi
-      ref: 9daaeb8573735d3758bc460fd36797e1a0587721
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_durus_hatirlatici:
     git:
       url: https://github.com/taktemurr-ops/uyg-durus-hatirlatici
-      ref: 0ffdd837d8e316f9afc7b192f45ea36c7c54be61
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_esneme_rutinleri:
     git:
       url: https://github.com/taktemurr-ops/uyg-esneme-rutinleri
-      ref: 78357df6c1cfa0ba89fba4e63c39418f831a885a
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_yoga_akislari:
     git:
       url: https://github.com/taktemurr-ops/uyg-yoga-akislari
-      ref: 68a47ce26782906451d7734be4b979f3436f4636
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_kosu_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-kosu-takibi
-      ref: 14c979351cbe11e72d9a16496c4af5de156e8dcb
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_bisiklet_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-bisiklet-takibi
-      ref: b1d4abc623dfd107ad447bada7ee9df13aa1295c
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_agirlik_antrenmani_gunlugu:
     git:
       url: https://github.com/taktemurr-ops/app-002-fitness-universe
-      ref: 95e50c200f2de015fbf7b0bed288670c15d13ded
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_makro_besin_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/app-006
-      ref: 1f0ba3bdd30e19ee7b208285809ce0a2450ad815
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_sigara_birakma:
     git:
       url: https://github.com/taktemurr-ops/uyg-sigara-birakma
-      ref: 5931f7f410ea8f5b0c2c25bb41162a92245aec71
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_ruh_hali_gunlugu:
     git:
       url: https://github.com/taktemurr-ops/uyg-ruh-hali-gunlugu
-      ref: 38f27be67853d386d8f3ef3552c7dd009f25af3a
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_sukur_gunlugu:
     git:
       url: https://github.com/taktemurr-ops/uyg-sukur-gunlugu
-      ref: 17054a253158a4afd1af5c2fd9d34ce900683c47
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_ruya_gunlugu:
     git:
       url: https://github.com/taktemurr-ops/uyg-ruya-gunlugu
-      ref: cfb951e3077a17a9d95fc7e62a76c445c948df8c
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_dis_fircalama_zamanlayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-dis-fircalama-zamanlayici
-      ref: a8005cc18aeabd2df5f232815d6b0f967bdb69ad
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_nabiz_olcer:
     git:
       url: https://github.com/taktemurr-ops/uyg-nabiz-olcer
-      ref: 9f28387653a4bbfdf8aecc3fa4d4eb7a8bd9575e
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_30_gun_meydan_okuma:
     git:
       url: https://github.com/taktemurr-ops/uyg-30-gun-meydan-okuma
-      ref: cb0164d623019380d3970f1e13f4cf56fe38edd9
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_kafein_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-kafein-takibi
-      ref: 920715a10e2f5905c5f9b80e79082cd32adc3b39
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_yuruyus_rotalari:
     git:
       url: https://github.com/taktemurr-ops/uyg-yuruyus-rotalari
-      ref: 2bb3c3a2ff2124a34083abc188b13ccd25b981c7
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_duvar_pilatesi:
     git:
       url: https://github.com/taktemurr-ops/uyg-duvar-pilatesi
-      ref: 1c58e21a9f94367b240883dfddd2c522b4bcbb0b
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_uyku_sesi_kaydi:
     git:
       url: https://github.com/taktemurr-ops/uyg-uyku-sesi-kaydi
-      ref: f43854ab465611355acaaddf12a2537a32c9b77d
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -173,11 +173,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 9b9e4186ed9b10d1b4ffd7b7deeec5376b304b34
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   saglik_motoru:
     git:
       url: https://github.com/taktemurr-ops/saglik-motoru
-      ref: bc0c8328684a1a7cc7f698114ef3fa4a79b83935
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
 
 dev_dependencies:
   flutter_test:
